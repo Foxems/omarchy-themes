@@ -33,13 +33,13 @@ omarchy theme install https://github.com/Foxems/omarchy-anime-theme.git
 
 <a href="https://github.com/Foxems/omarchy-manga-panel-theme"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-manga-panel-theme/main/preview.png" alt="Manga Panel desktop mockup with Resolve, an amber terminal border and the optional framed icons"></a>
 
-**Resolve** splits the screen into three portraits. **Vermilion** and **Far Shore** trade the close-ups for a mountain and a ship at sunset. The terminal pairs warm paper text with a deep brown background.
+**Resolve** splits the screen into three portraits. **Vermilion** shows a swordsman beneath a flowering tree, with a mountain in the distance. The terminal pairs warm paper text with a deep brown background.
 
 ```sh
 omarchy theme install https://github.com/Foxems/omarchy-manga-panel-theme.git
 ```
 
-[Explore Manga Panel](https://github.com/Foxems/omarchy-manga-panel-theme) · [Resolve](https://github.com/Foxems/omarchy-manga-panel-theme/blob/main/backgrounds/1-resolve.jpg) · [Vermilion](https://github.com/Foxems/omarchy-manga-panel-theme/blob/main/backgrounds/2-vermilion.jpg) · [Far Shore](https://github.com/Foxems/omarchy-manga-panel-theme/blob/main/backgrounds/3-far-shore.jpg)
+[Explore Manga Panel](https://github.com/Foxems/omarchy-manga-panel-theme) · [Resolve](https://github.com/Foxems/omarchy-manga-panel-theme/blob/main/backgrounds/1-resolve.jpg) · [Vermilion](https://github.com/Foxems/omarchy-manga-panel-theme/blob/main/backgrounds/2-vermilion.jpg)
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
